@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pipra Gau Website</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(-45deg, #00c6ff, #0072ff, #ff512f, #dd2476);
+  background-size: 400% 400%;
+  animation: bg 10s infinite;
+  color: white;
+  text-align: center;
+}
+
+@keyframes bg {
+  0% {background-position:0%;}
+  50% {background-position:100%;}
+  100% {background-position:0%;}
+}
+
+.login {
+  margin-top: 120px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 15px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background: yellow;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main {
+  display: none;
+  padding: 20px;
+}
+
+h1 {
+  text-shadow: 0 0 15px white;
+}
+
+/* IMAGE */
+img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* VIDEO */
+video {
+  width: 320px;
+  border-radius: 10px;
+}
+
+/* MAP */
+iframe {
+  width: 90%;
+  height: 300px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="login" id="loginBox">
+  <h2>🌾 Pipra Gau Login</h2>
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- MAIN -->
+<div class="main" id="main">
+
+  <h1>🌾 Welcome to Pipra Gau 🌾</h1>
+  <p>Hamaro gaon - hamaro garv ❤️</p>
+
+  <h2>📍 Location of Pipra Gau</h2>
+
+  <!-- REAL MAP -->
+  <iframe 
+    src="https://www.google.com/maps?q=Pipra,+Nepal&output=embed">
+  </iframe>
+
+  <h2>📸 Photos</h2>
+  <img src="image1.jpg">
+  <img src="image2.jpg">
+  <img src="image3.jpg">
+
+  <h2>🎥 Video</h2>
+  <video controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+</div>
+
+<script>
+function login() {
+  let u = document.getElementById("user").value;
+  let p = document.getElementById("pass").value;
+
+  if(u === "pipra" && p === "1234") {
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("main").style.display = "block";
+  } else {
+    alert("Wrong login!");
+  }
+}
+</script>
+
+</body>
+</html>
